@@ -185,8 +185,7 @@
     if (el) el.addEventListener("click", print);
   });
 
-  /* ---------- Matriz de competencias: puntos ---------- */
-  var TOTAL_DOTS = 10;
+  /* ---------- Matriz de competencias: barras de nivel ---------- */
   function levelWord(level) {
     if (level >= 88) return t("level.adv");
     if (level >= 75) return t("level.solid");
@@ -194,28 +193,24 @@
   }
 
   Array.prototype.forEach.call(document.querySelectorAll(".matrix-col li[data-level]"), function (item) {
-    var level = parseInt(item.getAttribute("data-level"), 10) || 0;
-    var filled = Math.round(level / 10);
+    var level = Math.max(0, Math.min(100, parseInt(item.getAttribute("data-level"), 10) || 0));
 
     var foot = document.createElement("div");
     foot.className = "sk-foot";
 
-    var dots = document.createElement("div");
-    dots.className = "dots";
-    dots.setAttribute("aria-hidden", "true");
-    for (var i = 0; i < TOTAL_DOTS; i++) {
-      var dot = document.createElement("span");
-      dot.className = i < filled ? "dot on" : "dot";
-      dot.style.transitionDelay = reduceMotion ? "0ms" : i * 35 + "ms";
-      dots.appendChild(dot);
-    }
+    var bar = document.createElement("div");
+    bar.className = "bar";
+    bar.setAttribute("aria-hidden", "true");
+    var fill = document.createElement("i");
+    fill.style.width = level + "%";
+    bar.appendChild(fill);
 
     var word = document.createElement("span");
     word.className = "sk-word";
     word.setAttribute("data-level", String(level));
     word.textContent = levelWord(level);
 
-    foot.appendChild(dots);
+    foot.appendChild(bar);
     foot.appendChild(word);
     item.appendChild(foot);
   });
