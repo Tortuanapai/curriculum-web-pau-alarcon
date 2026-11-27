@@ -40,7 +40,7 @@ window.CV_I18N = {
 
   ca: {
     "meta.title": "Pau Alarcón — Tècnic en Sistemes, Xarxes i Cloud",
-    "meta.desc": "Currículum de Pau Alarcón: tècnic SMX i estudiant de 2n d'ASIX. Suport, sistemes Windows i Linux, xarxes, Docker, Amazon S3 i Plesk.",
+    "meta.desc": "Currículum de Pau Alarcón: tècnic SMX i estudiant de 2n d'ASIX. Suport tècnic, sistemes, xarxes i serveis al núvol.",
 
     "skip": "Salta al contingut",
     "rail.label": "Índex del currículum",
@@ -62,7 +62,7 @@ window.CV_I18N = {
     "hero.portrait": "Retrat de Pau Alarcón",
     "hero.caption": "ASIX · Sistemes i Xarxes",
     "hero.role": "Tècnic en Sistemes i Xarxes <span class=\"sep\">/</span> estudiant de <strong>2n d'ASIX</strong>.",
-    "hero.lead": "Suport, sistemes Windows i Linux, xarxes i serveis cloud: contenidors amb Docker, emmagatzematge a Amazon S3 i hosting amb Plesk.",
+    "hero.lead": "Suport tècnic, sistemes Windows i Linux, xarxes i serveis al núvol.",
     "cta.talk": "Parlem <span aria-hidden=\"true\">→</span>",
     "cta.copy": "Copia l'email",
     "facts.label": "Dades destacades",
@@ -195,7 +195,7 @@ window.CV_I18N = {
 
   en: {
     "meta.title": "Pau Alarcón — Systems, Networks & Cloud Technician",
-    "meta.desc": "Résumé of Pau Alarcón: SMX technician and 2nd-year ASIX student. Support, Windows and Linux systems, networking, Docker, Amazon S3 and Plesk.",
+    "meta.desc": "Résumé of Pau Alarcón: SMX technician and 2nd-year ASIX student. Technical support, systems, networking and cloud services.",
 
     "skip": "Skip to content",
     "rail.label": "Résumé contents",
@@ -217,7 +217,7 @@ window.CV_I18N = {
     "hero.portrait": "Portrait of Pau Alarcón",
     "hero.caption": "ASIX · Systems &amp; Networks",
     "hero.role": "Systems &amp; Networks Technician <span class=\"sep\">/</span> <strong>2nd-year ASIX</strong> student.",
-    "hero.lead": "Support, Windows and Linux systems, networking and cloud services: containers with Docker, storage on Amazon S3 and hosting with Plesk.",
+    "hero.lead": "Technical support, Windows and Linux systems, networking and cloud services.",
     "cta.talk": "Let's talk <span aria-hidden=\"true\">→</span>",
     "cta.copy": "Copy email",
     "facts.label": "Key facts",

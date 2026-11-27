@@ -16,11 +16,11 @@
   --ink-3:      #9A9289;
   --rule:       rgba(243, 239, 231, 0.18);
   --rule-soft:  rgba(243, 239, 231, 0.09);
-  --accent:     #FF6A42;
-  --accent-txt: #FF8463;
-  --accent-bg:  rgba(255, 106, 66, 0.12);
-  --accent-2:   #FF4D8D;
-  --on-accent:  #1A0A05;
+  --accent:     #4C8DFF;
+  --accent-txt: #7AABFF;
+  --accent-bg:  rgba(76, 141, 255, 0.12);
+  --accent-2:   #4C8DFF;
+  --on-accent:  #06122B;
   --grid:       rgba(243, 239, 231, 0.05);
   --card:       rgba(255, 255, 255, 0.025);
 
@@ -51,11 +51,11 @@
   --ink-3:      #6F6860;
   --rule:       rgba(22, 20, 15, 0.14);
   --rule-soft:  rgba(22, 20, 15, 0.07);
-  --accent:     #D93A14;
-  --accent-txt: #B82E0C;
-  --accent-bg:  rgba(217, 58, 20, 0.08);
-  --accent-2:   #D61F69;
-  --on-accent:  #FFF8F4;
+  --accent:     #1F62E0;
+  --accent-txt: #1A52BE;
+  --accent-bg:  rgba(31, 98, 224, 0.08);
+  --accent-2:   #1F62E0;
+  --on-accent:  #FFFFFF;
   --grid:       rgba(22, 20, 15, 0.055);
   --card:       rgba(255, 255, 255, 0.7);
 }
@@ -1216,33 +1216,26 @@ main { padding-left: 0; }
 }
 
 
-/* ---------- 23. Capa vibrante ----------
-   Degradado de tres tintas (coral, magenta, violeta), vidrio
-   esmerilado en las tarjetas, color propio por familia de
-   competencias y logos flotando alrededor del retrato.
+/* ---------- 23. Capa de vidrio ----------
+   Una sola tinta (azul), vidrio esmerilado en las tarjetas,
+   barras de nivel y números de sección perfilados.
    Solo en pantalla: la impresión sigue en blanco y negro. */
 :root {
-  --c-a: #FF7A45;   /* coral */
-  --c-b: #FF4D8D;   /* magenta */
-  --c-c: #9B6BFF;   /* violeta */
-  --c-d: #2DD4FF;   /* cian */
-  --c-e: #3DDC97;   /* verde */
-  --c-f: #5B8CFF;   /* azul */
-  --grad: linear-gradient(110deg, var(--c-a) 0%, var(--c-b) 50%, var(--c-c) 100%);
+  --c-a: var(--accent);
+  --c-b: var(--accent);
+  --c-c: var(--accent);
+  --c-d: var(--accent);
+  --c-e: var(--accent);
+  --c-f: var(--accent);
+  --grad: linear-gradient(var(--accent), var(--accent));
   --glass: rgba(255, 255, 255, 0.035);
   --glass-brd: rgba(255, 255, 255, 0.1);
   --shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.8);
 }
 :root[data-theme="light"] {
-  --c-a: #E2531E;
-  --c-b: #D21E66;
-  --c-c: #6B3FE0;
-  --c-d: #0886A8;
-  --c-e: #0A8A5C;
-  --c-f: #2E5FD6;
   --glass: rgba(255, 255, 255, 0.72);
   --glass-brd: rgba(22, 20, 15, 0.1);
-  --shadow: 0 22px 50px -30px rgba(60, 30, 40, 0.35);
+  --shadow: 0 22px 50px -30px rgba(20, 40, 80, 0.3);
 }
 
 .i-docker { color: #2496ED; }
@@ -1251,12 +1244,6 @@ main { padding-left: 0; }
 :root[data-theme="light"] .i-docker { color: #1D63ED; }
 :root[data-theme="light"] .i-s3     { color: #3F7A1F; }
 :root[data-theme="light"] .i-plesk  { color: #1A86B5; }
-
-@property --ang {
-  syntax: "<angle>";
-  initial-value: 0deg;
-  inherits: false;
-}
 
 @media screen {
   /* Fondo: halos de color fijos y grano fino */
@@ -1292,17 +1279,17 @@ main { padding-left: 0; }
   .rail-nav a[aria-current="true"]::before { color: var(--c-b); }
   .lang button[aria-pressed="true"] { color: var(--on-accent); background: var(--grad); }
 
-  /* Texto con degradado de tres tintas */
+  /* Texto destacado en color sólido */
   .grad {
-    background-image: linear-gradient(100deg, var(--c-a), var(--c-b) 25%, var(--c-c) 50%, var(--c-b) 75%, var(--c-a));
-    background-size: 200% auto;
+    background: none; animation: none;
+    color: var(--accent-txt); -webkit-text-fill-color: var(--accent-txt);
   }
 
-  /* Portada */
-  .aurora span:nth-child(1) { background: radial-gradient(circle, var(--c-b) 0%, transparent 65%); opacity: 0.5; }
-  .aurora span:nth-child(2) { background: radial-gradient(circle, var(--c-a) 0%, transparent 65%); opacity: 0.42; }
-  .aurora span:nth-child(3) { background: radial-gradient(circle, var(--c-c) 0%, transparent 65%); opacity: 0.4; }
-  :root[data-theme="light"] .aurora span { opacity: 0.22; }
+  /* Portada: un halo suave */
+  .aurora span:nth-child(1) { background: radial-gradient(circle, var(--accent) 0%, transparent 65%); opacity: 0.3; }
+  .aurora span:nth-child(2) { background: radial-gradient(circle, var(--accent) 0%, transparent 65%); opacity: 0.14; }
+  .aurora span:nth-child(3) { display: none; }
+  :root[data-theme="light"] .aurora span { opacity: 0.14; }
 
   .spark {
     width: 8px; height: 8px; flex: none; border-radius: 50%;
@@ -1312,51 +1299,11 @@ main { padding-left: 0; }
   .eyebrow { border-color: var(--glass-brd); background: var(--glass); }
 
   .portrait {
-    padding: 3px;
-    background: conic-gradient(from var(--ang), var(--c-a), var(--c-b), var(--c-c), var(--c-d), var(--c-a));
-    box-shadow:
-      -24px 26px 70px -30px var(--c-c),
-      26px -18px 70px -30px var(--c-a);
-    animation: ring 9s linear infinite;
+    padding: 2px;
+    background: var(--accent);
+    box-shadow: 0 30px 70px -36px var(--accent);
   }
-  .portrait:hover {
-    box-shadow:
-      -24px 30px 80px -26px var(--c-c),
-      26px -18px 80px -26px var(--c-a);
-  }
-  @keyframes ring { to { --ang: 360deg; } }
-
-  .orbit { position: absolute; inset: 0; pointer-events: none; }
-  .orbit li {
-    position: absolute;
-    display: grid; place-items: center;
-    width: 2.9rem; height: 2.9rem; border-radius: 14px;
-    background: color-mix(in srgb, var(--paper-2) 82%, transparent);
-    border: 1px solid var(--glass-brd);
-    backdrop-filter: blur(10px);
-    box-shadow: var(--shadow);
-    animation: bob 6s ease-in-out infinite;
-    animation-delay: calc(var(--i) * -1.3s);
-  }
-  .orbit .ico { width: 1.45rem; height: 1.45rem; }
-  .orbit li:nth-child(1) { top: 9%;  left: -1.5rem; }
-  .orbit li:nth-child(2) { top: -1.3rem; right: 16%; }
-  .orbit li:nth-child(3) { top: 40%; right: -1.6rem; }
-  .orbit li:nth-child(4) { bottom: 22%; left: -1.8rem; }
-  .orbit li:nth-child(5) { top: 68%; right: -1.5rem; }
-  @keyframes bob {
-    0%, 100% { transform: translateY(0) rotate(-2deg); }
-    50%      { transform: translateY(-9px) rotate(3deg); }
-  }
-  @media (max-width: 859px) {
-    .orbit li { width: 2.3rem; height: 2.3rem; border-radius: 11px; }
-    .orbit .ico { width: 1.15rem; height: 1.15rem; }
-    .orbit li:nth-child(1) { left: auto; right: -1.2rem; top: 8%; }
-    .orbit li:nth-child(2) { top: -1rem; right: 34%; }
-    .orbit li:nth-child(3) { top: 38%; right: -1.2rem; }
-    .orbit li:nth-child(4) { display: none; }
-    .orbit li:nth-child(5) { top: 68%; right: -1.2rem; }
-  }
+  .portrait:hover { box-shadow: 0 38px 80px -34px var(--accent); }
 
   /* Botones */
   .btn-solid {
@@ -1372,7 +1319,7 @@ main { padding-left: 0; }
   }
   .btn-solid::after {
     content: ""; position: absolute; inset: 0; pointer-events: none;
-    background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.45) 50%, transparent 70%);
+    background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.3) 50%, transparent 70%);
     transform: translateX(-120%);
     transition: transform 0.8s var(--ease);
   }
@@ -1396,8 +1343,8 @@ main { padding-left: 0; }
     background: var(--grad);
   }
   .facts strong {
-    background: var(--grad);
-    -webkit-background-clip: text; background-clip: text;
+    background: none;
+    color: var(--ink); -webkit-text-fill-color: var(--ink);
   }
 
   /* Cabeceras: número gigante perfilado detrás del título */
@@ -1587,12 +1534,12 @@ main { padding-left: 0; }
 }
 
 @media screen and (prefers-reduced-motion: reduce) {
-  .portrait, .orbit li { animation: none; }
+  .portrait { animation: none; }
   .bar i { transform: none; }
 }
 
 @media print {
-  .orbit, .brand-row, .spark, .band-head::before { display: none !important; }
+  .brand-row, .spark, .band-head::before { display: none !important; }
   .bar { flex: 1; max-width: 30mm; height: 1.4mm; border-radius: 1mm; background: #ddd; overflow: hidden; }
   .bar i { display: block; height: 100%; background: #000; }
   .matrix-col.wide { grid-column: 1 / -1; }
