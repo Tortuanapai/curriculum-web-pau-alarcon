@@ -58,9 +58,7 @@ window.CV_I18N = {
     "theme.title": "Tema",
     "pdf.download": "Descarrega en PDF",
 
-    "hero.eyebrow": "Sistemes · Xarxes · <strong>Cloud</strong>",
     "hero.portrait": "Retrat de Pau Alarcón",
-    "hero.caption": "ASIX · Sistemes i Xarxes",
     "hero.role": "Tècnic en Sistemes i Xarxes <span class=\"sep\">/</span> estudiant de <strong>2n d'ASIX</strong>.",
     "hero.lead": "Suport tècnic, sistemes Windows i Linux, xarxes i serveis al núvol.",
     "cta.talk": "Parlem <span aria-hidden=\"true\">→</span>",
@@ -213,9 +211,7 @@ window.CV_I18N = {
     "theme.title": "Theme",
     "pdf.download": "Download as PDF",
 
-    "hero.eyebrow": "Systems · Networks · <strong>Cloud</strong>",
     "hero.portrait": "Portrait of Pau Alarcón",
-    "hero.caption": "ASIX · Systems &amp; Networks",
     "hero.role": "Systems &amp; Networks Technician <span class=\"sep\">/</span> <strong>2nd-year ASIX</strong> student.",
     "hero.lead": "Technical support, Windows and Linux systems, networking and cloud services.",
     "cta.talk": "Let's talk <span aria-hidden=\"true\">→</span>",
