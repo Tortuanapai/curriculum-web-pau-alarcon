@@ -138,6 +138,9 @@ window.CV_I18N = {
     "sk.prog": "Programació",
     "tools": "Eines",
 
+    "p0.title": "TPV per a Cadiash",
+    "p0.area": "Desenvolupament · Projecte real",
+    "p0.txt": "Desenvolupament d'un sistema TPV (terminal punt de venda) per al negoci Cadiash, en ús real.",
     "p1.title": "Xarxa amb VLAN, STP, RIP i NAT",
     "p1.txt": "VLAN, STP, encaminament RIP, NAT, DHCP i DNS, amb proves de connectivitat d'extrem a extrem.",
     "p2.title": "Domini amb Active Directory",
@@ -294,6 +297,9 @@ window.CV_I18N = {
     "sk.prog": "Programming",
     "tools": "Tools",
 
+    "p0.title": "POS system for Cadiash",
+    "p0.area": "Development · Real project",
+    "p0.txt": "Development of a POS (point-of-sale) system for the Cadiash business, in real use.",
     "p1.title": "Network with VLAN, STP, RIP and NAT",
     "p1.txt": "VLANs, STP, RIP routing, NAT, DHCP and DNS, with end-to-end connectivity tests.",
     "p2.title": "Active Directory domain",
