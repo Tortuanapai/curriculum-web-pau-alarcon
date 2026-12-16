@@ -33,7 +33,7 @@ Después abre `http://127.0.0.1:8777`.
   en el bloque `application/ld+json` del `<head>` y en la lista `commands` de `app.js`.
   Cambia todos los sitios a la vez (también vale para LinkedIn y GitHub).
 - **Experiencia**: cada puesto es un `<li class="tl-item">` de la sección 02. El puesto
-  actual lleva además la clase `tl-now` y la tarjeta `xp-feature`.
+  destacado lleva además la clase `tl-key` y la tarjeta `xp-feature`.
 - **Nivel de una competencia**: edita el atributo `data-level` del elemento `<li>`
   correspondiente en la sección 04. El valor va de 0 a 100; los puntos y la etiqueta
   (Avanzado, Sólido, En desarrollo) se calculan solos.
