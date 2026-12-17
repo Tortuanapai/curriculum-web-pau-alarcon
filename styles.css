@@ -1241,9 +1241,15 @@ main { padding-left: 0; }
 .i-docker { color: #2496ED; }
 .i-s3     { color: #6CB33E; }
 .i-plesk  { color: #52BBE6; }
+.i-grafana { color: #F46800; }
+.i-prometheus { color: #E6522C; }
+.i-jwt { color: #D63AFF; }
 :root[data-theme="light"] .i-docker { color: #1D63ED; }
 :root[data-theme="light"] .i-s3     { color: #3F7A1F; }
 :root[data-theme="light"] .i-plesk  { color: #1A86B5; }
+:root[data-theme="light"] .i-grafana { color: #C25300; }
+:root[data-theme="light"] .i-prometheus { color: #C2401E; }
+:root[data-theme="light"] .i-jwt { color: #9B1FC2; }
 
 @media screen {
   /* Fondo: halos de color fijos y grano fino */
