@@ -87,7 +87,7 @@ window.CV_I18N = {
     "pillar.cloud.txt": "Contenidors amb Docker, emmagatzematge a Amazon S3 i gestió de webs, dominis i correu amb Plesk.",
 
     "xp.hardysoft": "Consultora IT que dona suport integral a pimes de Catalunya: sistemes, xarxes, ciberseguretat i programari a mida.",
-    "xp.task1": "<strong>Suport a clients</strong> en remot i presencial: gestió d'incidències i atenció a l'usuari.",
+    "xp.task1": "<strong>Suport a clients</strong> en remot i presencial: gestió d'incidències amb osTicket i atenció a l'usuari.",
     "xp.task2": "<strong>Xarxes</strong>: suport en la instal·lació d'equips Ubiquiti, Fortinet i TP-Link, WiFi corporativa i VPN.",
     "xp.task3": "<strong>Sistemes</strong>: Windows Server, Linux, Microsoft 365 i virtualització amb VMware.",
     "xp.task4": "<strong>Seguretat</strong>: còpies de seguretat, antivirus i manteniment preventiu d'equips.",
@@ -126,6 +126,7 @@ window.CV_I18N = {
     "sk.linux": "Linux per terminal",
     "sk.virt": "Virtualització: VMware i VirtualBox",
     "sk.zabbix": "Monitorització amb Zabbix: hosts i alertes",
+    "sk.osticket": "Ticketing amb osTicket: registre, seguiment i tancament",
     "sk.tcpip": "TCP/IP, DHCP i DNS",
     "sk.vlan": "VLAN, STP, RIP i NAT",
     "sk.pt": "Packet Tracer i Wireshark",
@@ -247,7 +248,7 @@ window.CV_I18N = {
     "pillar.cloud.txt": "Containers with Docker, storage on Amazon S3, and managing websites, domains and email with Plesk.",
 
     "xp.hardysoft": "IT consultancy providing end-to-end support to SMEs in Catalonia: systems, networks, cybersecurity and custom software.",
-    "xp.task1": "<strong>Customer support</strong>, remote and on-site: incident management and user assistance.",
+    "xp.task1": "<strong>Customer support</strong>, remote and on-site: incident management with osTicket and user assistance.",
     "xp.task2": "<strong>Networking</strong>: helping install Ubiquiti, Fortinet and TP-Link equipment, corporate WiFi and VPN.",
     "xp.task3": "<strong>Systems</strong>: Windows Server, Linux, Microsoft 365 and virtualization with VMware.",
     "xp.task4": "<strong>Security</strong>: backups, antivirus and preventive hardware maintenance.",
@@ -286,6 +287,7 @@ window.CV_I18N = {
     "sk.linux": "Linux command line",
     "sk.virt": "Virtualization: VMware and VirtualBox",
     "sk.zabbix": "Monitoring with Zabbix: hosts and alerts",
+    "sk.osticket": "Ticketing with osTicket: logging, tracking and closure",
     "sk.tcpip": "TCP/IP, DHCP and DNS",
     "sk.vlan": "VLAN, STP, RIP and NAT",
     "sk.pt": "Packet Tracer and Wireshark",
