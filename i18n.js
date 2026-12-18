@@ -83,7 +83,7 @@ window.CV_I18N = {
     "facts.english": "Anglès Cambridge",
     "state.graduated": "Titulat",
     "state.ongoing": "En curs",
-    "role.hs": "Tècnic IT",
+    "role.hs": "Administrador de sistemes i xarxes",
 
     "profile.statement": "Responsable, constant i amb ganes d'aprendre. M'agrada entendre per què falla una cosa, arreglar-la i deixar-la documentada.",
     "lang.ca": "Català",
@@ -261,7 +261,7 @@ window.CV_I18N = {
     "facts.english": "Cambridge English",
     "state.graduated": "Graduated",
     "state.ongoing": "In progress",
-    "role.hs": "IT Technician",
+    "role.hs": "Systems and Network Administrator",
 
     "profile.statement": "Responsible, consistent and eager to learn. I like to understand why something fails, fix it and leave it documented.",
     "lang.ca": "Catalan",
